@@ -36,13 +36,6 @@ spark-warehouse/
 .spark-events/
 
 # ==============================
-# DATA LAKE — RAW & CURATED
-# ==============================
-data/raw/
-data/curated/
-data/clean/
-
-# ==============================
 # FILE DATA (ukuran besar)
 # ==============================
 *.parquet
